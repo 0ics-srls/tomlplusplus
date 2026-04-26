@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/repo",
+    "file": "/repo/_scip/stub.cpp",
+    "arguments": ["clang++", "-std=c++17", "-I/repo/.", "-c", "/repo/_scip/stub.cpp", "-o", "/tmp/stub.o"]
+  }
+]
